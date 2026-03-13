@@ -1,0 +1,43 @@
+/* CONTAINER */
+
+.parallax{
+width:100%;
+overflow:hidden;
+position:relative;
+}
+
+/* ROW SCROLL */
+
+.scroller{
+display:flex;
+flex-wrap:nowrap;
+white-space:nowrap;
+}
+
+/* TEXT SCROLL */
+
+.scroller span{
+font-size:100px;
+font-weight:900;
+letter-spacing:4px;
+margin-right:80px;
+text-transform:uppercase;
+line-height:1;
+}
+
+/* jika pakai class dari App.jsx */
+
+.custom-scroll-text{
+font-size:100px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:900px){
+
+.scroller span{
+font-size:50px;
+margin-right:40px;
+}
+
+}
